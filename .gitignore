@@ -1,0 +1,14 @@
+.DS_Store
+
+<<<<<<< HEAD
+# raw captured evidence contains real PII — keep local, never publish
+evidence/
+*.html
+=======
+# raw captured evidence contains real student PII, keep local, never publish
+/evidence/
+*.html
+
+# outreach playbook, not part of the public disclosure
+/outreach/
+>>>>>>> e00b375 (POST.md: user's exact 298-char opener (Premium) + verified char counts, tweet 3 fitted)
